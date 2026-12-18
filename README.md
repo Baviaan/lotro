@@ -154,7 +154,7 @@ You can paste the code directly in the discord app when clicking the join server
 | Command | Example | Notes |
 | ------- | ------- | ----- |
 | **/remove_roles** | /remove_roles | Removes the class roles you have. |
-| **/specs** \<class\> \<spec\> | /specs captain yellow | Sets your specialization for a class. |
+| **/specs** \<class\> \<spec\> \[tier\] | /specs captain yellow | Sets your specialization for a class. If tier is omitted it applies to all tiers. |
 | **/time_zones personal** \<timezone\> | /time_zones personal europe/london | Set to server time by default. This timezone is used to interpret *your* raid commands. |
 
 ### Info commands
